@@ -10,3 +10,8 @@
 ## Commit 
 `git commit -m "mmmmmmmm"`
 
+## Connect to Remote
+`git remote add origin https://github.com/AAAAAAAA/RRRRRRRRR.git`
+
+## Push files to Cloud
+`git push origin master`
